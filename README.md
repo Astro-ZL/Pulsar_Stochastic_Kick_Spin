@@ -105,6 +105,6 @@ python scripts/summarize_lsr_sensitivity.py
 
 Citation metadata are provided in `CITATION.cff`.
 
-Repository: https://github.com/Astro-ZL/Pulsar_Stochastic_Kick_Radius
+Repository: https://github.com/Astro-ZL/Pulsar_Stochastic_Kick_Spin
 
 Code is licensed under MIT (`LICENSE`). Author-generated posterior samples, derived tables, figures and documentation are licensed under CC BY 4.0 (`LICENSE-DATA`). Observational source references and third-party terms are described in `THIRD_PARTY_DATA.md`.
