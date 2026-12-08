@@ -1,6 +1,6 @@
-# Pulsar Kick–Spin Coupling
+# No Evidence for Kick-Induced Spin in the Observed Pulsar Population
 
-Analysis code, Jupyter notebooks, data and results for **Pulsar Kick–Spin Coupling: Constraints from a Stochastic Natal-Kick Framework**, by Zheng Li, Zhi-Qiang You, Xiaojin Liu and Xing-Jiang Zhu.
+Analysis code, Jupyter notebooks, data and results for **No Evidence for Kick-Induced Spin in the Observed Pulsar Population**, by Zheng Li, Zhi-Qiang You, Xiaojin Liu and Xing-Jiang Zhu.
 
 The archive contains the Full and Null spin models for all 12 configurations of the 77-pulsar and 47-pulsar samples, the 12 matched likelihood comparisons used for the BIC calculation, and the single-kick comparison. It also includes the expanded torque-coupling prior experiments and the five manuscript figures (Figures 1–4 and A1). The earlier Full-model and evidence results are retained. A supplementary calculation evaluates the LSR distance-prior sensitivity with the Lorimer et al. (2006) Model C prior.
 
